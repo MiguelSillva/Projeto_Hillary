@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Controle - Agendamentos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Painel de Agendamentos</h1>
+            <p>Visualize e gerencie todos os horários marcados.</p>
+        </header>
+
+        <section id="admin-area" class="card">
+            <button id="btn-exportar-csv" class="btn btn-secondary">Exportar para Excel</button>
+            
+            <h3 style="margin-top: 2rem;">Agendamentos Registrados</h3>
+            <div class="tabela-container">
+                <table id="tabela-agendamentos">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Telefone</th>
+                            <th>Data</th>
+                            <th>Hora</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpo-tabela">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+    
+</main>
+
+<script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-auth-compat.js"></script>
+
+<script src="admin.js"></script>
+</body>
+</html>

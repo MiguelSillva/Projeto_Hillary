@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-color: #E1A4B4; /* Rosa suave */
+    --secondary-color: #F8F4F4; /* Fundo claro */
+    --text-color: #333;
+    --dark-color: #583340; /* Rosa escuro/Vinho */
+    --white-color: #fff;
+    --shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    width: 100%;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    color: var(--dark-color);
+    font-weight: 700;
+}
+
+.card {
+    background: var(--white-color);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+.card h2 {
+    color: var(--dark-color);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: var(--dark-color);
+}
+
+.btn-secondary {
+    background-color: #777;
+}
+
+.btn-secondary:hover {
+    background-color: #555;
+}
+
+.hidden {
+    display: none;
+}
+
+#secao-confirmacao p {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#admin-area h3 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+
+.tabela-container {
+    overflow-x: auto; /* Garante que a tabela seja responsiva em telas pequenas */
+}
+
+#tabela-agendamentos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+#tabela-agendamentos th, #tabela-agendamentos td {
+    padding: 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+#tabela-agendamentos thead {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+#tabela-agendamentos tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#tabela-agendamentos tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Adicione estas classes no final do seu arquivo style.css */
+
+.horarios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+    margin-top: 1rem;
+}
+
+.horario-btn {
+    padding: 0.8rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    background-color: var(--white-color);
+    color: var(--primary-color);
+    cursor: pointer;
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.horario-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.horario-btn.selecionado {
+    background-color: var(--dark-color);
+    color: var(--white-color);
+    border-color: var(--dark-color);
+}
+
+.horario-btn.ocupado {
+    background-color: #e9ecef;
+    color: #adb5bd;
+    border-color: #dee2e6;
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
+
+#btn-confirmar-agendamento:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
